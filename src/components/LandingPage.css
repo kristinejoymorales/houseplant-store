@@ -1,0 +1,8 @@
+.landing {
+  background-image: url('/public/images/Copilot_20251024_044541.png');
+  background-size: cover;
+  height: 100vh;
+  text-align: center;
+  color: white;
+  padding-top: 20%;
+}
